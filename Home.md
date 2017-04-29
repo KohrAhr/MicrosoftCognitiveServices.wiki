@@ -1,6 +1,14 @@
-This is wrapper for Embarcadero Delphi DX10 and higher. For x86 & x64 Windows OS based platform.
+This is wrapper for Embarcadero Delphi DX10 and higher. 
+Single Library for 
+* Native Windows Application
+* FireMonkey (FMX) cross-platform for MACOS, IOS, Android and Windows
+Support x86 & x64 platform for all platforms!
+
+Demo project for Windows and FireMonkey included
+
 
 ![](http://1click.lv/faceapi/about.jpg)
+
 
 Using Microsoft Cognitive Services Face Api version 1.0 from Y2017.
 
