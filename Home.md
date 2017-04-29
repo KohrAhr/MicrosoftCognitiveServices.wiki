@@ -2,16 +2,14 @@
 
 
 
-#### Single Library for
+#### Single Library for x86 & x64 platforms for
 * Native Microsoft Windows Application (VCL)
 * FireMonkey (FMX) cross-platform for OSX, iOS, Android and Windows
 
 https://en.wikipedia.org/wiki/FireMonkey
 
-#### Support x86 & x64 platform for all platforms!
 
-
-Demo project for Windows and FireMonkey included
+Demo project for Windows and on FireMonkey included
 
 
 ![](http://1click.lv/faceapi/about.jpg)
