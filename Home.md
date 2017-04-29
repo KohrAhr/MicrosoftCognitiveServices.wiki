@@ -1,8 +1,10 @@
-This is wrapper for Embarcadero Delphi DX10 and higher. 
-Single Library for 
-* Native Windows Application
+## This is wrapper for Embarcadero Delphi DX10 and higher. 
+
+#### Single Library for
+* Native Microsoft Windows Application (VCL)
 * FireMonkey (FMX) cross-platform for MACOS, IOS, Android and Windows
-Support x86 & x64 platform for all platforms!
+#### Support x86 & x64 platform for all platforms!
+
 
 Demo project for Windows and FireMonkey included
 
