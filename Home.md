@@ -1,4 +1,4 @@
-## This is wrapper for Embarcadero Delphi DX10 and higher. 
+## This is Microsoft Cognitive services Face API wrapper `(interface/class/types)` for Embarcadero Delphi DX10 and higher. 
 
 #### Single Library for
 * Native Microsoft Windows Application (VCL)
