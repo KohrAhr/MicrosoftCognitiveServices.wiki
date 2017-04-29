@@ -1,8 +1,13 @@
 ## This is Microsoft Cognitive services Face API wrapper `(interface/class/types)` for Embarcadero Delphi DX10 and higher. 
 
+
+
 #### Single Library for
 * Native Microsoft Windows Application (VCL)
-* FireMonkey (FMX) cross-platform for MACOS, IOS, Android and Windows
+* FireMonkey (FMX) cross-platform for OSX, iOS, Android and Windows
+
+https://en.wikipedia.org/wiki/FireMonkey
+
 #### Support x86 & x64 platform for all platforms!
 
 
