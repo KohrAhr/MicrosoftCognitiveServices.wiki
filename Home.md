@@ -15,6 +15,14 @@ Demo project for Windows and on FireMonkey included
 ![](http://1click.lv/faceapi/about.jpg)
 
 
+MACOSX Demo:
+![](http://1click.lv/faceapi/macosxsample.png)
+
+
+Windows10 Demo:
+![](http://1click.lv/faceapi/win10sample.png)
+
+
 Using Microsoft Cognitive Services Face Api version 1.0 from Y2017.
 
 https://www.microsoft.com/cognitive-services/en-us/face-api
