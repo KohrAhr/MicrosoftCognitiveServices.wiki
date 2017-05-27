@@ -2,7 +2,7 @@
 
 
 
-#### Single [DELPHI](http://pascal.today/) Library for x86 & x64 platforms for
+#### Single [DELPHI](http://pascal.today/) Library (+asynchronous) for x86 & x64 platforms for
 * Native Microsoft Windows Application (VCL)
 * FireMonkey (FMX) cross-platform for OSX, iOS, Android and Windows
 
