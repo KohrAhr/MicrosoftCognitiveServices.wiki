@@ -1,3 +1,5 @@
+https://www.diatomenterprises.com/technologies/a-practical-comparison-of-face-detection-and-recognition-tools/
+
 ## This is Microsoft Cognitive services Face API wrapper `(interface/class/types)` for Embarcadero Delphi DX10 and higher. 
 
 
